@@ -138,7 +138,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="175.73"
+          width="175.7"
           height="8"
           fill="#0530ad"
         />
@@ -146,7 +146,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="175.73"
+          x="175.7"
           y="0"
           width="36.62"
           height="8"
@@ -156,9 +156,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="212.35"
+          x="212.32"
           y="0"
-          width="19.26"
+          width="19.29"
           height="8"
           fill="#5e5086"
         />
@@ -199,7 +199,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#0530ad" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Mathematical Programming System 70.29%
+        Mathematical Programming System 70.28%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
@@ -213,7 +213,7 @@
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#5e5086" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Haskell 7.70%
+        Haskell 7.72%
       </text>
     </g>
   </g></g><g transform="translate(231.51166689395902, 0)"><g transform="translate(0, 0)">
